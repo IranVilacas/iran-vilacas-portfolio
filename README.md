@@ -93,3 +93,12 @@ iran-vilacas-portfolio/
 - LinkedIn: https://www.linkedin.com/in/iran-vilacas-0ba99320a/
 - GitHub: https://github.com/IranVilacas
 - E-mail: iranjuniorcr@gmail.com
+
+---
+<!-- marca-iran-vilacas -->
+### ✦ Marca do autor
+
+**Iran Vilacas** — Analista de Desenvolvimento Jr. | Sistemas de Informação  
+[GitHub](https://github.com/IranVilacas) · [LinkedIn](https://www.linkedin.com/in/iran-vilacas-0ba99320a/) · Rio das Ostras/RJ, Brasil
+
+> Construído com curiosidade, código e persistência. — **Iran Vilacas**
